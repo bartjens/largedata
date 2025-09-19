@@ -1,0 +1,1714 @@
+<?xml version="1.0"?>
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+  <SOAP-ENV:Body>
+  <MCCI_IN200101 xmlns="urn:hl7-org:v3"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xmlns:pharm="urn:ihe:pharm:medication"
+               xsi:schemaLocation="urn:hl7-org:v3 ../schemas/MCCI_IN200101.xsd"
+               type="Batch">
+		<QUMA_IN991203NL04>
+    <id extension="d03c66b1df3fa4a0c7680ef163909dce" root="2.16.840.1.113883.2.4.6.6.1.1"/>
+    <creationTime value="20250919102816"/>
+    <versionCode code="NICTIZEd2005-Okt"/>
+    <interactionId extension="QUMA_IN991203NL04" root="2.16.840.1.113883.1.6"/>
+    <profileId root="2.16.840.1.113883.2.4.3.11.1" extension="810"/>
+    <processingCode code="P"/>
+    <processingModeCode code="T"/>
+    <acceptAckCode code="NE"/>
+    <acknowledgement typeCode="AA">
+        <targetMessage>
+            <id root="2.16.840.1.113883.2.4.6.6.1.1" extension="eafb5ff65fd24ab9836aa5a333c36c14"/>
+        </targetMessage>
+    </acknowledgement>
+    <receiver>
+        <device>
+            <id root="2.16.840.1.113883.2.4.6.6" extension="1"/>
+        </device>
+    </receiver>
+    <sender>
+        <device>
+            <id root="2.16.840.1.113883.2.4.6.6" extension="31"/>
+        </device>
+    </sender>
+    <ControlActProcess moodCode="EVN">
+        <authorOrPerformer typeCode="AUT">
+            <participant>
+                <AssignedDevice>
+                    <id root="2.16.528.1.1007.3.2" extension="900001111"/>
+                    <id root="2.16.840.1.113883.2.4.6.6" extension="31"/>
+                    <Organization>
+                        <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                        <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                    </Organization>
+                </AssignedDevice>
+            </participant>
+        </authorOrPerformer>
+        <subject>
+
+		<organizer xmlns:hl7nl="urn:hl7-nl:v3" classCode="CLUSTER" moodCode="EVN">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9432"/>
+                <code codeSystem="2.16.840.1.113883.6.96" code="419891008" displayName="Gegevensobject"/>
+                <statusCode code="completed"/>
+                <recordTarget>
+                    <patientRole>
+			<id extension="999900596" root="2.16.840.1.113883.2.4.6.3"/>
+			<patient>
+				<name>
+					<given qualifier="IN">G.</given>
+					<family qualifier="BR">XXX_Groot</family>
+				</name>
+				<administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1" displayName="Man"/>
+				<birthTime value="19631101"/>
+			</patient>
+		</patientRole>
+                </recordTarget>
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="a6a2ed5f8bdbf51c45ac2f6f348ce29d" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="88749" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="VLOEIBARE VOEDING MET O.A. VITAMINE K" codeSystemName="G-Standaard PRK">
+							<translation code="130575" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="VLOEIBARE VOEDING MET O.A. VITAMINE K" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="225848dc13558c31f5029f6f997cf874"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="ee7b3696e66d2f99af96b4cb5f1dc05e" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="84980" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="RIVASTIGMINE PLEISTER  9,5MG/24UUR (EX/PER/TE/SDZ)" codeSystemName="G-Standaard PRK">
+							<translation code="128368" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="RIVASTIGMINE PLEISTER  9,5MG/24UUR (EX/PER/TE/SDZ)" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="819dff0d3e3f403956cb4672c34aed55"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="daaa2f1777b8bd7ef7ff303dc6b3ec30" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="7137" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="SULFASALAZINE TABLET MSR 500MG" codeSystemName="G-Standaard PRK">
+							<translation code="19968" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="SULFASALAZINE TABLET MSR 500MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="3c6ba34035a3311652290c7509c2dad9"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="729b4ea932ca84411024fd23baaf2bd9" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="104728" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="MORFINE INFVLST   1MG/ML" codeSystemName="G-Standaard PRK">
+							<translation code="140376" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="MORFINE INFVLST   1MG/ML" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="a54a96f22a2f486051698de27ca414cd"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="10e441c8484d13f94e777ff1854ef77b" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="83925" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="LENALIDOMIDE CAPSULE 15MG" codeSystemName="G-Standaard PRK">
+							<translation code="127647" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="LENALIDOMIDE CAPSULE 15MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="172abdeb5bda642af4569593775e1bfd"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="705cacffb61867fdfce88c92ec57102b" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="24724" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="ZIDOVUDINE CAPSULE 100MG" codeSystemName="G-Standaard PRK">
+							<translation code="64211" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="ZIDOVUDINE CAPSULE 100MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="6793d598f855d8dad1836af7bdc90f64"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="d06e2384bddcbcfc241ee2a7bb013618" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="125539" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="EPOPROSTENOL INFUUS" codeSystemName="G-Standaard PRK">
+							<translation code="157481" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="EPOPROSTENOL INFUUS" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="393cd128f57ee812be1e99c74b7f68fb"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="b3ab990df884b4e5d09d1971d9d76051" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="96563" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="ALLOPURINOL CAPSULE 10MG" codeSystemName="G-Standaard PRK">
+							<translation code="135739" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="ALLOPURINOL CAPSULE 10MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="3490d20d17eeafc05f529133e17e51ea"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="37f5d1c12b1674ff34ad6536b0875ab0" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="90077" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="REHYDRATIEZOUT BRUISTABLET HEALTHYPHARM/MYLAN" codeSystemName="G-Standaard PRK">
+							<translation code="131431" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="REHYDRATIEZOUT BRUISTABLET HEALTHYPHARM/MYLAN" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="019ef905496d7b4bb48cf8ef55435bd8"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				
+		<component typeCode="COMP">
+                    <substanceAdministration classCode="SBADM" moodCode="RQO">
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9430"/>
+                        <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9429"/>
+                        <id extension="6b2a61693ae2fe7f5d8c2c16a57af476" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                        <code code="33633005" displayName="voorschrijven van geneesmiddel (verrichting)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                        <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                        <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+                            <low value="20250611000000"/> 
+                        </effectiveTime>
+                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                        
+					<consumable>
+				<manufacturedProduct>
+					<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+					<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="2860" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="LEVODOPA/CARBIDOPA TABLET  100/10MG" codeSystemName="G-Standaard PRK">
+							<translation code="10103" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="LEVODOPA/CARBIDOPA TABLET  100/10MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+					</manufacturedMaterial>
+				</manufacturedProduct>
+			</consumable>
+                        <author>
+                            <time value="20250611130000"/>
+                            <assignedAuthor>
+                                <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                                <code code="0100" codeSystem="2.16.840.1.113883.2.4.6.7" displayName="Huisartsen, niet nader gespecificeerd" codeSystemName="COD016-VEKT Vektis Zorgverlenersspecificatie (subberoepsgroep)" codeSystemVersion="2020-10-23T00:00:00"/>
+                                <assignedPerson>
+                                    <name>
+                                        <given qualifier="BR">Peter</given>
+                                        <prefix qualifier="VV">van </prefix>
+                                        <family qualifier="BR">Pulver</family>
+                                    </name>
+                                </assignedPerson>
+                                <representedOrganization>
+                                    <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                                    <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>1</houseNumber>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedAuthor>
+                        </author>
+                        <entryRelationship typeCode="COMP">
+                            <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                        </entryRelationship>
+                        <entryRelationship typeCode="COMP" inversionInd="true">
+                            <procedure classCode="PROC" moodCode="EVN">
+                                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                                <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="41ba6a04f5a2be31ab75e7eddfd8ec5e"/>
+                                <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                            </procedure>
+                        </entryRelationship>  
+                    </substanceAdministration>
+                </component>
+				</organizer>
+</subject>
+        <queryAck>
+            <queryId root="2.16.840.1.113883.2.4.3.140.1.3" extension="84bc536f-94ea-4bb4-a9ff-cd094d346356"/>
+            <queryResponseCode code="OK"/>
+            <resultTotalQuantity value="1"/>
+            <resultCurrentQuantity value="1"/>
+            <resultRemainingQuantity value="0"/>
+        </queryAck>
+    </ControlActProcess>
+</QUMA_IN991203NL04>
+
+		<QUTA_IN991213NL02>
+    <id extension="d6302b0c5d5e0ce9d5d3478032d1af7c" root="2.16.840.1.113883.2.4.6.6.1.1"/>
+    <creationTime value="20250919102816"/>
+    <versionCode code="NICTIZEd2005-Okt"/>
+    <interactionId extension="QUTA_IN991213NL02" root="2.16.840.1.113883.1.6"/>
+    <profileId root="2.16.840.1.113883.2.4.3.11.1" extension="810"/>
+    <processingCode code="P"/>
+    <processingModeCode code="T"/>
+    <acceptAckCode code="NE"/>
+    <acknowledgement typeCode="AA">
+        <targetMessage>
+            <id root="2.16.840.1.113883.2.4.6.6.1.1" extension="f26d7e76e0bf1ecd5aa66ac2e9f12fca"/>
+        </targetMessage>
+    </acknowledgement>
+    <receiver>
+        <device>
+            <id root="2.16.840.1.113883.2.4.6.6" extension="1"/>
+        </device>
+    </receiver>
+    <sender>
+        <device>
+            <id root="2.16.840.1.113883.2.4.6.6" extension="31"/>
+        </device>
+    </sender>
+    <ControlActProcess moodCode="EVN">
+        <authorOrPerformer typeCode="AUT">
+            <participant>
+                <AssignedDevice>
+                    <id root="2.16.528.1.1007.3.2" extension="900001111"/>
+                    <id root="2.16.840.1.113883.2.4.6.6" extension="31"/>
+                    <Organization>
+                        <id extension="00001111" root="2.16.528.1.1007.3.3"/>
+                        <name>Huisartsenpraktijk Pulver &amp; Partners</name>
+                    </Organization>
+                </AssignedDevice>
+            </participant>
+        </authorOrPerformer>
+        <subject>
+
+		<organizer xmlns:hl7nl="urn:hl7-nl:v3" classCode="CLUSTER" moodCode="EVN">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9432"/>
+                <code codeSystem="2.16.840.1.113883.6.96" code="419891008" displayName="Gegevensobject"/>
+                <statusCode code="completed"/>
+                <recordTarget>
+                    <patientRole>
+			<id extension="999900596" root="2.16.840.1.113883.2.4.6.3"/>
+			<patient>
+				<name>
+					<given qualifier="IN">G.</given>
+					<family qualifier="BR">XXX_Groot</family>
+				</name>
+				<administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1" displayName="Man"/>
+				<birthTime value="19631101"/>
+			</patient>
+		</patientRole>
+                </recordTarget>
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="b7ecfec01ab58c812d1d7af8e125bdc9" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="2238977" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="CENAMAN DRINK BOSVRUCHTEN" codeSystemName="G-Standaard HPK">
+							<translation code="88749" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="VLOEIBARE VOEDING MET O.A. VITAMINE K" codeSystemName="G-Standaard PRK"/>
+							<translation code="130575" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="VLOEIBARE VOEDING MET O.A. VITAMINE K" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="a6a2ed5f8bdbf51c45ac2f6f348ce29d" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="225848dc13558c31f5029f6f997cf874"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="81edc47c922ba0f09805596fb599cc5d" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="2293633" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="PERMENTE 9,5MG/24UUR PL TR" codeSystemName="G-Standaard HPK">
+							<translation code="84980" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="RIVASTIGMINE PLEISTER  9,5MG/24UUR (EX/PER/TE/SDZ)" codeSystemName="G-Standaard PRK"/>
+							<translation code="128368" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="RIVASTIGMINE PLEISTER  9,5MG/24UUR (EX/PER/TE/SDZ)" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="ee7b3696e66d2f99af96b4cb5f1dc05e" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="819dff0d3e3f403956cb4672c34aed55"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="25d4f770126a17f465fc5539e998f2fd" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="1867784" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="SULFASALAZINE MYL 500MG MSR" codeSystemName="G-Standaard HPK">
+							<translation code="7137" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="SULFASALAZINE TABLET MSR 500MG" codeSystemName="G-Standaard PRK"/>
+							<translation code="19968" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="SULFASALAZINE TABLET MSR 500MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="daaa2f1777b8bd7ef7ff303dc6b3ec30" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="3c6ba34035a3311652290c7509c2dad9"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="be5ff2b14a223ae90a28ad5978b5fd2f" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="2284146" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="MORFINE HCL 50MG/50ML INFV" codeSystemName="G-Standaard HPK">
+							<translation code="104728" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="MORFINE INFVLST   1MG/ML" codeSystemName="G-Standaard PRK"/>
+							<translation code="140376" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="MORFINE INFVLST   1MG/ML" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="729b4ea932ca84411024fd23baaf2bd9" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="a54a96f22a2f486051698de27ca414cd"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="47bfc2faeef71a3b58a27f9484845f84" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="1892290" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="REVLIMID 15MG CAPSULE" codeSystemName="G-Standaard HPK">
+							<translation code="83925" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="LENALIDOMIDE CAPSULE 15MG" codeSystemName="G-Standaard PRK"/>
+							<translation code="127647" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="LENALIDOMIDE CAPSULE 15MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="10e441c8484d13f94e777ff1854ef77b" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="172abdeb5bda642af4569593775e1bfd"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="4cfb6a784d75e386460fcaa3f50cfcd3" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="595861" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="RETROVIR 100MG CAPSULE" codeSystemName="G-Standaard HPK">
+							<translation code="24724" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="ZIDOVUDINE CAPSULE 100MG" codeSystemName="G-Standaard PRK"/>
+							<translation code="64211" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="ZIDOVUDINE CAPSULE 100MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="705cacffb61867fdfce88c92ec57102b" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="6793d598f855d8dad1836af7bdc90f64"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="95b0e41f4ef1bf325ca9b8dcda00e779" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="2512408" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="EPOPROSTENOL V INFUSIE NVZA" codeSystemName="G-Standaard HPK">
+							<translation code="125539" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="EPOPROSTENOL INFUUS" codeSystemName="G-Standaard PRK"/>
+							<translation code="157481" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="EPOPROSTENOL INFUUS" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="d06e2384bddcbcfc241ee2a7bb013618" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="393cd128f57ee812be1e99c74b7f68fb"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="400e3808bd862bcffb8acce09c8b67bc" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="2161451" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="ALLOPURINOL 10MG CAPSULE" codeSystemName="G-Standaard HPK">
+							<translation code="96563" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="ALLOPURINOL CAPSULE 10MG" codeSystemName="G-Standaard PRK"/>
+							<translation code="135739" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="ALLOPURINOL CAPSULE 10MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="b3ab990df884b4e5d09d1971d9d76051" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="3490d20d17eeafc05f529133e17e51ea"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="5f0780667da3cf2958dd7bd1dfc255df" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="1998439" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="HEALTHYPHARM ORS BRUISTABL" codeSystemName="G-Standaard HPK">
+							<translation code="90077" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="REHYDRATIEZOUT BRUISTABLET HEALTHYPHARM/MYLAN" codeSystemName="G-Standaard PRK"/>
+							<translation code="131431" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="REHYDRATIEZOUT BRUISTABLET HEALTHYPHARM/MYLAN" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="37f5d1c12b1674ff34ad6536b0875ab0" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="019ef905496d7b4bb48cf8ef55435bd8"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				
+		<component typeCode="COMP">
+              <substanceAdministration classCode="SBADM" moodCode="RQO">
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9416"/>
+                <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9415"/>
+                <id extension="784ba052d905d4cd7794286c647ea4c1" root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
+                <code code="422037009" displayName="Toedieningsafspraak" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                <text mediaType="text/plain">1 maal per dag 1 stuk, Oraal</text>
+                <effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="IVL_TS">
+					<low value="20250611000000"/> 
+                </effectiveTime>
+                <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="oraal" codeSystemName="G-Standaard Toedieningswegen"/>
+                 
+				<consumable>
+					<manufacturedProduct>
+						<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9362"/>
+						<manufacturedMaterial classCode="MMAT" determinerCode="KIND">
+						<code code="693065" codeSystem="2.16.840.1.113883.2.4.4.7" displayName="LEVODOPA/CARB PCH 110 TABL" codeSystemName="G-Standaard HPK">
+							<translation code="2860" codeSystem="2.16.840.1.113883.2.4.4.10" displayName="LEVODOPA/CARBIDOPA TABLET  100/10MG" codeSystemName="G-Standaard PRK"/>
+							<translation code="10103" codeSystem="2.16.840.1.113883.2.4.4.1" displayName="LEVODOPA/CARBIDOPA TABLET  100/10MG" codeSystemName="G-Standaard GPK"/>
+						</code>
+						</manufacturedMaterial>
+					</manufacturedProduct>
+					</consumable>
+                <author>
+                  <time value="20250611133000"/>
+                  <assignedAuthor>
+                     <id extension="000001111" root="2.16.528.1.1007.3.1"/>
+                    <representedOrganization>
+                      <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                      <name>Apotheek De Gulle Gaper</name>
+                      <addr use="WP">
+                        <streetName>Dorpsstraat</streetName>
+                        <houseNumber>12</houseNumber>
+                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                        <postalCode>1234 AA</postalCode>
+                        <city>Ons Dorp</city>
+                      </addr>
+                    </representedOrganization>
+                  </assignedAuthor>
+                </author>
+                <entryRelationship typeCode="COMP">
+                   <sequenceNumber value="1"/>
+                           
+		<substanceAdministration classCode="SBADM" moodCode="RQO">
+			<templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9359"/>
+			<effectiveTime xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xmlns="http://hl7.org/fhir" xsi:type="Timing">
+				<repeat>
+					<frequency value="1"/>
+					<period value="1"/>
+					<periodUnit value="d"/>
+				</repeat>
+			</effectiveTime>
+			<doseQuantity>
+				<center value="1" >
+					<translation value="1" code="245" displayName="sk" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" codeSystemName="G-Standaard&#xA0;thesaurus&#xA0;basiseenheden"/>
+				</center>
+			</doseQuantity>
+			<consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+		</substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="REFR">
+                  <substanceAdministration classCode="SBADM" moodCode="RQO">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9384"/>
+
+					<id extension="6b2a61693ae2fe7f5d8c2c16a57af476" root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
+                    <code code="33633005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Medicatieafspraak"/>
+                    <consumable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/>
+                  </substanceAdministration>
+                </entryRelationship>
+                <entryRelationship typeCode="COMP" inversionInd="true">
+                  <procedure classCode="PROC" moodCode="EVN">
+                    <templateId root="2.16.840.1.113883.2.4.3.11.60.20.77.10.9084"/>
+                    <id root="2.16.840.1.113883.2.4.3.11.999.77.1.1" extension="41ba6a04f5a2be31ab75e7eddfd8ec5e"/>
+                    <code code="1" displayName="Medicamenteuze behandeling" codeSystem="2.16.840.1.113883.2.4.3.11.60.20.77.5.3"/>
+                  </procedure>
+                </entryRelationship>  
+              </substanceAdministration>
+            </component>
+				</organizer>
+</subject>
+        <queryAck>
+            <queryId root="2.16.840.1.113883.2.4.3.140.1.3" extension="84bc536f-94ea-4bb4-a9ff-cd094d346356"/>
+            <queryResponseCode code="OK"/>
+            <resultTotalQuantity value="1"/>
+            <resultCurrentQuantity value="1"/>
+            <resultRemainingQuantity value="0"/>
+        </queryAck>
+    </ControlActProcess>
+</QUTA_IN991213NL02>
+</MCCI_IN200101>
+  </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
